@@ -150,6 +150,10 @@ main {
   &:hover span {
     transform: translate(4px, -4px);
   }
+
+  &--muted {
+    color: var(--muted);
+  }
 }
 
 // ---------- cursor
@@ -691,7 +695,7 @@ main {
   background: linear-gradient(140deg, var(--border-strong), transparent 40%, rgba(var(--accent2-rgb), 0.4));
   box-shadow: 0 40px 100px -40px rgba(var(--accent-rgb), 0.45);
 
-  a {
+  a, .media-box {
     display: block;
     overflow: hidden;
     border-radius: calc(var(--radius) - 1px);
@@ -723,6 +727,14 @@ main {
     font-size: 18px;
     color: var(--muted);
     margin-bottom: 20px;
+  }
+
+  .project-role {
+    font-family: var(--display);
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: var(--green);
+    margin: -6px 0 12px;
   }
 
   .tags {

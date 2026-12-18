@@ -137,20 +137,31 @@ export const Portfolio = () => (
             {PORTFOLIO.map((p, i) => (
                 <Reveal key={p.id} className={`project ${i % 2 ? 'project--reverse' : ''}`} y={60}>
                     <TiltCard className="project-media">
-                        <a href={p.url} target="_blank" rel="noreferrer" aria-label={`Open ${p.title}`}>
-                            <img src={p.image} alt={`${p.title} screenshot`} loading="lazy"/>
-                        </a>
+                        {p.url ? (
+                            <a href={p.url} target="_blank" rel="noreferrer" aria-label={`Open ${p.title}`}>
+                                <img src={p.image} alt={`${p.title} screenshot`} loading="lazy"/>
+                            </a>
+                        ) : (
+                            <div className="media-box">
+                                <img src={p.image} alt={`${p.title} cover`} loading="lazy"/>
+                            </div>
+                        )}
                     </TiltCard>
                     <div className="project-info">
-                        <span className="project-num">0{i + 1}</span>
+                        <span className="project-num">{String(i + 1).padStart(2, '0')}</span>
                         <h3>{p.title}</h3>
+                        {p.role && <p className="project-role">{p.role}</p>}
                         <p>{p.description}</p>
                         <div className="tags">
                             {p.stack.split(' · ').map(t => <span key={t}>{t}</span>)}
                         </div>
-                        <a className="link-arrow" href={p.url} target="_blank" rel="noreferrer">
-                            Visit {new URL(p.url).hostname.replace('www.', '')} <span>↗</span>
-                        </a>
+                        {p.url ? (
+                            <a className="link-arrow" href={p.url} target="_blank" rel="noreferrer">
+                                {p.linkLabel || `Visit ${new URL(p.url).hostname.replace('www.', '')}`} <span>↗</span>
+                            </a>
+                        ) : (
+                            <span className="link-arrow link-arrow--muted">Client under NDA</span>
+                        )}
                     </div>
                 </Reveal>
             ))}

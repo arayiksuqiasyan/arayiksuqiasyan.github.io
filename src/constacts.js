@@ -1,16 +1,18 @@
 import inkinShot from './photo/portfolio/inkin.jpg'
 import sezameShot from './photo/portfolio/sezame.jpg'
 import airdropShot from './photo/portfolio/airdrop.jpg'
+import bookShot from './photo/portfolio/book.jpg'
+import procurementShot from './photo/portfolio/procurement.jpg'
+import igamingShot from './photo/portfolio/igaming.jpg'
+import bettingShot from './photo/portfolio/betting.jpg'
+import logisticsShot from './photo/portfolio/logistics.jpg'
+import catsGameShot from './photo/portfolio/cats-game.jpg'
+import runeSurvivalShot from './photo/portfolio/rune-survival.jpg'
+import matchguardShot from './photo/portfolio/matchguard.jpg'
 import slider from './photo/slider.png'
 import pokemon from './photo/pokemon.png'
 import gallery from './photo/gallery.png'
-import drag from './photo/drag.png'
 import board from './photo/board.png'
-import poekapi from './photo/poekapi.png'
-import fileSystem from './photo/file-system.png'
-import classTodo from './photo/classTodo.png'
-import moneyRt from './photo/moneyRt.png'
-import suffixTree from './photo/suffix-tree.png'
 
 
 export const MyLinks = [
@@ -104,6 +106,74 @@ export const EXPERIENCE = [
 
 export const PORTFOLIO = [
     {
+        id: 11,
+        title: 'Promo Card-Battle Game',
+        role: 'Frontend Lead · sole frontend developer',
+        stack: 'React · Next.js · Zustand · Framer Motion',
+        description: 'New Year card-battle game inside the app of a top marketplace: 15M game launches, 300K+ unique players, peak 30K online at once. Built the whole game frontend in 2 months — pure React, no canvas, smooth on phones.',
+        image: catsGameShot,
+    },
+    {
+        id: 12,
+        title: 'White-Label iGaming Platform',
+        role: 'Senior Angular Developer',
+        stack: 'Angular · Signals · Zoneless · TypeScript · RxJS',
+        description: 'Casino, sportsbook and betslip for 15+ partner brands on one shared core via iframe, with a theme and Pug templates per partner. Signals and zoneless change detection for fast rendering under heavy load.',
+        image: igamingShot,
+    },
+    {
+        id: 13,
+        title: 'Paid Book Platform',
+        role: 'Fullstack Developer',
+        stack: 'Next.js 16 · React 19 · Payload CMS · PostgreSQL · Prisma',
+        description: 'One business book in 6 formats. Built from scratch: 3D page-flip PDF/ePub reader with server-side access control, secure HLS audiobook player (AES-128 key rotation, one-time tokens), Payload CMS landing.',
+        image: bookShot,
+    },
+    {
+        id: 14,
+        title: 'Rune Survival',
+        url: 'https://apps.apple.com/us/app/rune-survival/id6834859239',
+        linkLabel: 'View on the App Store',
+        role: 'Sole developer',
+        stack: 'React Native · TypeScript · Skia',
+        description: 'Horde-survival mobile game for iOS and Android: 2D rendering with Skia at 60 fps, in-app purchases, rewarded ads, cloud saves, Game Center.',
+        image: runeSurvivalShot,
+    },
+    {
+        id: 15,
+        title: 'Matchguard',
+        url: 'https://apps.apple.com/us/app/matchguard/id6843811733',
+        linkLabel: 'View on the App Store',
+        role: 'Sole developer',
+        stack: 'React Native · TypeScript · Skia',
+        description: 'Match-3 puzzle combined with a real-time battle for iPhone and iPad: every match summons warriors. In-app purchases, rewarded ads, iCloud backup.',
+        image: matchguardShot,
+    },
+    {
+        id: 16,
+        title: 'White-Label Sports Betting',
+        role: 'Senior Angular Developer',
+        stack: 'Angular · WebSocket · RxJS · TypeScript · SCSS',
+        description: 'Real-time sports betting app in a high-traffic environment. Several partner brands on one codebase with their own themes (SCSS mixins, Pug).',
+        image: bettingShot,
+    },
+    {
+        id: 17,
+        title: 'White-Label Logistics ERP',
+        role: 'Senior React Developer · team of ~30 frontend devs',
+        stack: 'React · TypeScript · Trimble Maps · Pusher.js',
+        description: 'Multi-theme logistics ERP for trucking. My parts: live GPS truck tracking, validated forms, real-time tables via Pusher.js, truck capacity calculations, modals, login, email verification and Google sign-in.',
+        image: logisticsShot,
+    },
+    {
+        id: 18,
+        title: 'Enterprise B2G Procurement System',
+        role: 'Fullstack Developer',
+        stack: 'Angular · Kendo UI · Laravel · PostgreSQL',
+        description: 'Government-sector procurement: 180+ legally binding document templates generated from request and contract data, Laravel REST API, Angular 14 + Kendo UI, contract complaint tracking with auto-locking. ~330 tasks closed.',
+        image: procurementShot,
+    },
+    {
         id: 1,
         title: 'inKin',
         url: 'https://www.inkin.com/',
@@ -143,11 +213,5 @@ export const GIT_WORKS = [
     {id:1,img:slider, url:'https://arayiksuqiasyan.github.io/slider/',title:'Slider'},
     {id:2,img:pokemon, url:'https://arayiksuqiasyan.github.io/pokemon/',title:'Pokemon'},
     {id:3,img:gallery, url:'https://arayiksuqiasyan.github.io/gallery/',title:'Gallery'},
-    {id:4,img:drag, url:'https://arayiksuqiasyan.github.io/drag/',title:'Drag'},
     {id:5,img:board, url:'https://arayiksuqiasyan.github.io/board/',title:'Board'},
-    {id:6,img:poekapi, url:'https://arayiksuqiasyan.github.io/detiles/lugia',title:'Pokemon Api'},
-    {id:7,img:fileSystem, url:'https://arayiksuqiasyan.github.io/file-system/#/',title:'File-System'},
-    {id:8,img:classTodo, url:'https://arayiksuqiasyan.github.io/react-class-componet/',title:'class-component-list'},
-    {id:9,img:moneyRt, url:'https://arayiksuqiasyan.github.io/money-RT/#/works',title:'money-RT'},
-    {id:10,img:suffixTree, url:'https://arayiksuqiasyan.github.io/suffix-tree/',title:'Suffix-tree'},
 ]
